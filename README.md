@@ -1,102 +1,106 @@
-🤖 BOT PR — Python Automation Tool
+🤖 BOT PR
 
-Bot PR adalah program berbasis Python yang dirancang untuk membantu menjalankan berbagai proses secara otomatis melalui sistem bot. Program ini dibuat dengan struktur sederhana, tampilan terminal yang interaktif, serta beberapa fungsi pendukung untuk mempermudah pengguna dalam mengoperasikan bot.
+BOT PR adalah proyek otomasi berbasis Python yang menggunakan modul native hasil kompilasi Cython, dirancang untuk lingkungan Android ARM64 melalui Termux.
 
----
+Proyek ini menyediakan sistem eksekusi sederhana, pemuatan modul, serta antarmuka terminal yang ringan dan mudah digunakan.
 
-📌 Tentang Bot
+✨ Fitur
 
-Bot PR merupakan project Python yang dikembangkan untuk kebutuhan otomatisasi dan pembelajaran pemrograman. Program ini mengutamakan kemudahan penggunaan, efisiensi proses, serta pengelolaan kode yang terstruktur.
+- Sistem otomasi berbasis Python.
+- Modul native hasil kompilasi Cython.
+- Launcher sederhana dan ringan.
+- Mendukung perangkat Android ARM64.
+- Instalasi dan penggunaan yang mudah.
+- Struktur proyek modular.
 
-Dengan menggunakan Bot PR, pengguna dapat menjalankan fungsi yang tersedia melalui terminal tanpa harus mengoperasikan setiap proses secara manual.
+📱 Persyaratan
 
-✨ Fitur Utama
-
-- Simple Interface — Tampilan terminal sederhana dan mudah digunakan.
-- Automation System — Mendukung proses otomatisasi sesuai fungsi program.
-- Python Based — Dibangun menggunakan bahasa pemrograman Python.
-- Easy Configuration — Konfigurasi program mudah disesuaikan.
-- Lightweight — Struktur program dibuat agar mudah dijalankan.
-- Modular Code — Memudahkan pengembangan dan penambahan fitur.
-- Error Handling — Mendukung penanganan kesalahan pada proses tertentu.
-
-📂 Struktur File
-
-BOT-PR/
-│
-├── pr.py
-├── README.md
-└── requirements.txt
-
-⚙️ Persyaratan
-
-Sebelum menjalankan program, pastikan perangkat sudah memiliki:
-
-- Python 3.x
-- pip
-- Koneksi internet (jika diperlukan oleh fitur program)
+- Perangkat Android ARM64.
+- Termux.
+- Python 3.14 (CPython).
+- Koneksi internet.
 
 📥 Instalasi
 
-1. Update Package
+1. Perbarui paket Termux
 
 pkg update && pkg upgrade -y
 
-2. Install Python
+2. Instal paket yang diperlukan
 
-pkg install python -y
-pkg install git -y
+pkg install python git -y
 
-3. Clone Repository
+3. Unduh repository
 
-git clone https://github.com/USERNAME/REPOSITORY.git
+git clone https://github.com/SllowlyDev/BOT_PR.git
 
-4. Masuk ke Folder
+4. Masuk ke direktori proyek
 
-cd REPOSITORY
+cd BOT_PR
 
-5. Install Requirements
+5. Periksa versi Python
 
-pip install -r requirements.txt
+python --version
 
-6. Jalankan Program
+Pastikan menggunakan CPython 3.14 yang kompatibel dengan modul native.
 
-python pr.py
+6. Instal module Python
 
-🚀 Cara Penggunaan
+pip install requests rich
 
-1. Jalankan program melalui terminal.
-2. Tunggu hingga menu utama ditampilkan.
-3. Pilih fitur yang tersedia.
-4. Masukkan data sesuai instruksi program.
-5. Tunggu hingga proses selesai.
-6. Hasil proses akan ditampilkan sesuai fungsi yang dijalankan.
+7. Jalankan program
 
-🛠️ Teknologi
+python run.py
 
-Teknologi| Keterangan
-Python| Bahasa pemrograman utama
-Requests| HTTP request (jika digunakan)
-Cython| Kompilasi modul Python (opsional)
-Termux| Lingkungan menjalankan program di Android
+📂 Struktur Proyek
+
+BOT_PR/
+│
+├── run.py
+├── setup.py
+├── pr2.cpython-314-aarch64-linux-android.so
+└── README.md
+
+⚙️ Informasi Modul
+
+File| Keterangan
+"run.py"| File utama untuk menjalankan program
+"setup.py"| Konfigurasi kompilasi Cython
+"pr2.cpython-314-aarch64-linux-android.so"| Modul Python hasil kompilasi native
+"README.md"| Dokumentasi proyek
+
+Dependensi Python
+
+Module| Fungsi
+"requests"| Komunikasi HTTP dan API
+"rich"| Tampilan antarmuka terminal
+
+⚠️ Kompatibilitas
+
+Modul ".so" telah ditujukan untuk lingkungan berikut:
+
+- CPython 3.14
+- Android ARM64 / AArch64
+- Lingkungan Linux Android
+
+Penggunaan versi Python atau arsitektur perangkat yang tidak sesuai dapat menyebabkan kegagalan saat memuat modul.
 
 ⚠️ Disclaimer
 
-Project ini dibuat untuk tujuan pembelajaran, pengembangan, dan eksperimen pemrograman.
+Proyek ini ditujukan untuk keperluan edukasi, pengembangan, dan eksperimen. Pengguna bertanggung jawab atas penggunaan perangkat lunak ini serta wajib mematuhi kebijakan platform dan peraturan yang berlaku.
 
-Pengguna bertanggung jawab atas penggunaan program ini. Pastikan seluruh aktivitas mengikuti ketentuan layanan platform terkait dan tidak digunakan untuk aktivitas yang merugikan pihak lain.
+👨‍💻 Pengembang
 
-👨‍💻 Developer
+SllowlyDev
 
-Developer: Your Name
-Project: Bot PR
-Language: Python
-Platform: Android / Linux / Windows
+GitHub: https://github.com/SllowlyDev
 
 ---
 
-<p align="center">
-  <b>BOT PR — Python Automation Project</b>
-  <br>
-  <i>Simple • Efficient • Flexible</i>
-</p>
+<div align="center">BOT PR
+
+Python Automation • Cython • Android ARM64
+
+Dikembangkan oleh SllowlyDev
+
+</div>
