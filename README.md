@@ -21,6 +21,7 @@ Proyek ini menyediakan sistem eksekusi sederhana, pemuatan modul, serta antarmuk
 - Koneksi internet.
 
 📥 Instalasi
+link Termux : https://f-droid.org/repo/com.termux_1022.apk
 
 1. Perbarui paket Termux
 
